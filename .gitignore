@@ -1,0 +1,24 @@
+# Local inputs, fitted estimators and environments
+.venv/
+.env
+.env.*
+!.env.example
+.ruff_cache/
+.coverage
+htmlcov/
+*.pem
+*.key
+*.parquet
+*.csv.gz
+.streamlit/secrets.toml
+data/
+models/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.vscode/
+.DS_Store
+*.log
+*.tmp
+*.part
